@@ -1,12 +1,12 @@
 {
-  "lastFetchedAt": "2026-12-28T16:26:37.124Z",
+  "lastFetchedAt": "2026-12-31T14:23:25.543Z",
   "itemsPerFeed": 6,
   "sources": {
     "ucl": {
       "label": "UCL Information Studies",
       "url": "https://www.ucl.ac.uk/arts-humanities/information-studies/news",
       "fetchOk": true,
-      "lastFetchedAt": "2026-12-28T16:26:37.124Z",
+      "lastFetchedAt": "2026-12-31T14:23:25.543Z",
       "items": [
         {
           "title": "CeKOR public lecture by Dr Jack Andersen, University of Copenhagen",
@@ -56,7 +56,7 @@
       "label": "TU Darmstadt — HDSM",
       "url": "https://hdsm.hypotheses.org/category/digital_oral_history_lab",
       "fetchOk": true,
-      "lastFetchedAt": "2026-12-28T16:26:37.124Z",
+      "lastFetchedAt": "2026-12-31T14:23:25.543Z",
       "items": [
         {
           "title": "Recording Available: Introduction to Data Sovereignty / Digital Independence in Research",
